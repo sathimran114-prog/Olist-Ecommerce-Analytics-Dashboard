@@ -59,17 +59,19 @@ The analytical view retained records with unavailable delivery status, while del
 
 An overview of e-commerce sales and order performance through interactive KPIs and visualizations.
 
-![Sales Overview](images/page1-sales-overview.png)
+![Sales Overview](page1-sales-overview.png)
 
 ### Page 2 — Customer Analysis
 
 Explores customer distribution, geographical performance, and one-time versus repeat customer behavior.
 
-![Customer Analysis](images/page2-customer-analysis.png)
+![Customer Analysis](page2-customer-analysis.png)
 
 ### Page 3 — Delivery & Fulfillment Performance
 
 Analyzes delivery speed, late orders, geographical delivery differences, and potential logistics risks.
+
+![Delivery & Fulfillment](page3-delivery-fulfillment.png)
 
 Key features:
 
@@ -121,16 +123,7 @@ AP and RR recorded the highest average delivery times in the dashboard view. Rev
 
 The objective of this project is to demonstrate practical Data Analytics skills by combining SQL-based data preparation, data modeling, DAX calculations, and interactive business intelligence reporting in an end-to-end portfolio project.
 
-### Dashboard Preview
 
-#### 1. Sales Overview
-![Sales Overview](images/page1-sales-overview.png)
-
-#### 2. Customer Analysis
-![Customer Analysis](images/page2-customer-analysis.png)
-
-#### 3. Delivery & Fulfillment
-![Delivery & Fulfillment](images/page3-delivery-fulfillment.png)
 
 ## Author
 
