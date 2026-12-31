@@ -71,8 +71,6 @@ Explores customer distribution, geographical performance, and one-time versus re
 
 Analyzes delivery speed, late orders, geographical delivery differences, and potential logistics risks.
 
-![Delivery & Fulfillment](page3-delivery-fulfillment.png)
-
 Key features:
 
 - Average Delivery Days
@@ -86,7 +84,7 @@ Key features:
 - Dynamic Delivery Insight section
 - Interactive Customer State, Delivery Status, and Order Month slicers
 
-![Delivery & Fulfillment Performance](images/page3-delivery-fulfillment.png)
+![Delivery & Fulfillment](page3-delivery-fulfillment.png)
 
 ## Key Delivery Insights
 
@@ -122,7 +120,6 @@ AP and RR recorded the highest average delivery times in the dashboard view. Rev
 ## Project Objective
 
 The objective of this project is to demonstrate practical Data Analytics skills by combining SQL-based data preparation, data modeling, DAX calculations, and interactive business intelligence reporting in an end-to-end portfolio project.
-
 
 
 ## Author
