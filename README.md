@@ -124,13 +124,13 @@ The objective of this project is to demonstrate practical Data Analytics skills 
 ### Dashboard Preview
 
 #### 1. Sales Overview
-![Sales Overview](page1-sales-overview.png)
+![Sales Overview](images/page1-sales-overview.png)
 
 #### 2. Customer Analysis
-![Customer Analysis](page2-customer-analysis.png)
+![Customer Analysis](images/page2-customer-analysis.png)
 
 #### 3. Delivery & Fulfillment
-![Delivery & Fulfillment](page3-delivery-fulfillment.png)
+![Delivery & Fulfillment](images/page3-delivery-fulfillment.png)
 
 ## Author
 
